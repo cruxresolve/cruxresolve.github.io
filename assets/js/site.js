@@ -160,17 +160,17 @@
         product: "GhostBridge GB-01",
         destination: "stripe_checkout",
         currency: "USD",
-        value: 50,
+        value: 89,
         ...context
       });
 
       track("begin_checkout", {
         currency: "USD",
-        value: 50,
+        value: 89,
         items: [{
           item_id: "ghostbridge",
           item_name: "GhostBridge",
-          price: 50,
+          price: 89,
           quantity: 1
         }],
         ...context

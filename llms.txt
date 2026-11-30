@@ -39,7 +39,7 @@ GhostTune is an independent ECU tuning application available for iPhone and iPad
 
 GhostBridge is the Crux Resolve wireless serial connectivity hardware family.
 
-- GB-01 retail price: $50 USD + $8 U.S. shipping; tax calculated at checkout.
+- GB-01 retail price: $89 USD + $8 U.S. shipping; tax calculated at checkout.
 - Current product page: https://cruxresolve.com/ghostbridge.html
 - WiFi serial device server solution page: https://cruxresolve.com/wifi-serial-device-server.html
 - General RS232 over WiFi guide: https://cruxresolve.com/rs232-wifi.html
